@@ -1,0 +1,17 @@
+-- Natural Join
+SELECT * FROM Sailors NATURAL JOIN Reserves;
+
+-- Equi-Join
+SELECT * FROM Sailors s, Reserves r WHERE s.sid = r.sid;
+
+-- Inner Join
+SELECT s.sname, r.bid FROM Sailors s INNER JOIN Reserves r ON s.sid = r.sid;
+
+-- Left Outer Join
+SELECT s.sname, r.bid FROM Sailors s LEFT JOIN Reserves r ON s.sid = r.sid;
+
+-- Right Outer Join
+SELECT s.sname, r.bid FROM Sailors s RIGHT JOIN Reserves r ON s.sid = r.sid;
+
+-- Full Outer Join (if supported)
+SELECT s.sname, r.bid FROM Sailors s FULL OUTER JOIN Reserves r ON s.sid = r.sid;

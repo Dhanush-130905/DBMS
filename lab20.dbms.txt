@@ -1,0 +1,10 @@
+-- Primary Index (automatically created on PRIMARY KEY)
+CREATE TABLE Sailors (
+  sid INT PRIMARY KEY,
+  sname VARCHAR(50),
+  age INT,
+  rating INT
+);
+
+-- Secondary Index
+CREATE INDEX idx_sname ON Sailors(sname);

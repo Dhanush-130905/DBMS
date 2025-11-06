@@ -1,0 +1,9 @@
+SELECT InstructorName
+FROM Instructors i
+JOIN Courses c ON i.InstructorID = c.CourseID
+WHERE c.CourseName = 'Operating Systems';
+
+SELECT c.CourseName, COUNT(e.StudentID) AS Student_Count
+FROM Courses c
+LEFT JOIN Enrollments e ON c.CourseID = e.CourseID
+GROUP BY c.CourseName;

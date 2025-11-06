@@ -1,0 +1,8 @@
+SELECT sname
+FROM Sailors
+WHERE sid IN (SELECT sid FROM Reserves WHERE bid = 103);
+
+
+SELECT sname
+FROM Sailors
+WHERE sid NOT IN (SELECT sid FROM Reserves WHERE bid = 103);

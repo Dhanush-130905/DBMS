@@ -1,0 +1,20 @@
+CREATE TABLE Sailors (
+  sid INT PRIMARY KEY,
+  sname VARCHAR(50),
+  age INT,
+  rating INT
+);
+
+CREATE TABLE Boats (
+  bid INT PRIMARY KEY,
+  bname VARCHAR(50),
+  bcolor VARCHAR(20)
+);
+
+CREATE TABLE Reserves (
+  sid INT,
+  bid INT,
+  rdate DATE,
+  FOREIGN KEY (sid) REFERENCES Sailors(sid),
+  FOREIGN KEY (bid) REFERENCES Boats(bid)
+);

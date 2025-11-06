@@ -1,0 +1,16 @@
+SELECT sname, age FROM Sailors WHERE age > 30;
+
+SELECT sid, sname, rating FROM Sailors WHERE rating = 8;
+
+SELECT sid FROM Reserves WHERE bid = 101
+UNION
+SELECT sid FROM Reserves WHERE bid = 102;
+
+SELECT DISTINCT s.sname, b.bname
+FROM Sailors s
+JOIN Reserves r ON s.sid = r.sid
+JOIN Boats b ON r.bid = b.bid;
+
+SELECT rating, MAX(age) AS Max_Age
+FROM Sailors
+GROUP BY rating;

@@ -1,0 +1,11 @@
+SELECT sname
+FROM Sailors
+WHERE sid IN (
+  SELECT sid FROM Reserves r
+  JOIN Boats b ON r.bid = b.bid
+  WHERE b.bcolor = 'Red'
+  UNION
+  SELECT sid FROM Reserves r
+  JOIN Boats b ON r.bid = b.bid
+  WHERE b.bcolor = 'Green'
+);

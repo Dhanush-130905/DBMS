@@ -1,0 +1,7 @@
+SELECT AVG(age) AS Average_Age FROM Sailors;
+SELECT MIN(age) AS Minimum_Age FROM Sailors;
+SELECT MAX(age) AS Maximum_Age FROM Sailors;
+SELECT COUNT(*) AS Total_Sailors FROM Sailors;
+SELECT SUM(rating) AS Total_Rating FROM Sailors;
+GRANT SELECT, INSERT ON Sailors TO user1;
+REVOKE INSERT ON Sailors FROM user1;

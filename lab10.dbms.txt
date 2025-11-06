@@ -1,0 +1,8 @@
+SELECT companyn, SUM(amount) AS Total_Amount
+FROM Company
+GROUP BY companyn;
+
+SELECT companyn, MIN(amount) AS Min_Amount
+FROM Company
+GROUP BY companyn;
+

@@ -1,0 +1,25 @@
+CREATE TABLE Students (
+  StudentID INT PRIMARY KEY,
+  StudentName VARCHAR(50),
+  Major VARCHAR(50)
+);
+
+CREATE TABLE Courses (
+  CourseID INT PRIMARY KEY,
+  CourseName VARCHAR(50),
+  Credits INT
+);
+
+CREATE TABLE Enrollments (
+  StudentID INT,
+  CourseID INT,
+  EnrollmentDate DATE,
+  FOREIGN KEY (StudentID) REFERENCES Students(StudentID),
+  FOREIGN KEY (CourseID) REFERENCES Courses(CourseID)
+);
+
+CREATE TABLE Instructors (
+  InstructorID INT PRIMARY KEY,
+  InstructorName VARCHAR(50),
+  Phone VARCHAR(15)
+);

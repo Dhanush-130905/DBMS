@@ -1,0 +1,4 @@
+SELECT companyn, SUM(amount) AS Total_Amount
+FROM Company
+GROUP BY companyn
+HAVING SUM(amount) > 10000;

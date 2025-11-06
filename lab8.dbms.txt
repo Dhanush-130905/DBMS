@@ -1,0 +1,8 @@
+SELECT sid
+FROM Sailors
+WHERE rating = (SELECT MAX(rating) FROM Sailors);
+
+
+SELECT sid
+FROM Sailors
+WHERE rating > ANY (SELECT rating FROM Sailors WHERE sname = 'Andy');

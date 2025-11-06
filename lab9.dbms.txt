@@ -1,0 +1,4 @@
+CREATE TABLE Company (
+  companyn VARCHAR(50),
+  amount DECIMAL(10,2)
+);
